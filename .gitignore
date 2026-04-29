@@ -1,0 +1,14 @@
+# Quartus generated output
+db/
+incremental_db/
+output_files/
+
+# Quartus local workspace / backups
+*.qws
+*.bak
+*.orig
+
+# Editor / OS noise
+.vscode/
+Thumbs.db
+Desktop.ini
